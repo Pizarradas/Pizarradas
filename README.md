@@ -1,41 +1,39 @@
 # José Luis Pizarro
 
-**Senior Product Designer & Design Engineer.** Llevo más de 20 años en producto digital y trabajo donde se juntan el diseño y el código: sistemas de diseño, design tokens y el paso de Figma a front-end.
+**Senior Product Designer & Design Engineer.** I've spent 20+ years in digital product, working where design meets code: design systems, design tokens and the path from Figma to production front-end. Based in Madrid.
 
-*I design and build design systems, from Figma to production front-end code. 20+ years in digital product. Based in Madrid.*
+## SYX, my design system
 
-## SYX, mi sistema de diseño
-
-[**SYX**](https://github.com/Pizarradas/syx) es un sistema de diseño en SCSS basado en tokens, sin dependencias de CSS externas. Está preparado para que lo usen personas y agentes de IA: incluye un contrato y un vocabulario cerrado para que la IA no se invente clases ni tokens.
+[**SYX**](https://github.com/Pizarradas/syx) is a token-based SCSS design system with no external CSS dependencies. It's built for both people and AI agents: it includes a contract and a closed vocabulary so AI doesn't make up classes or tokens.
 
 ```bash
 npm install syx-design-system
 ```
 
-[Ver la web](https://pizarradas.github.io/syx/) · [Repositorio](https://github.com/Pizarradas/syx)
+[View website](https://pizarradas.github.io/syx/) · [Repository](https://github.com/Pizarradas/syx)
 
-## Proyectos
+## Projects
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://pizarradas.github.io/poetica/"><img src="https://raw.githubusercontent.com/Pizarradas/poetica/main/src/front/compartir.jpg" alt="Letras que bajan por el tubo de una máquina de engranajes"></a>
+      <a href="https://pizarradas.github.io/poetica/"><img src="https://raw.githubusercontent.com/Pizarradas/poetica/main/src/front/compartir.jpg" alt="Letters travelling down the tube of a geared machine"></a>
       <br><strong><a href="https://github.com/Pizarradas/poetica">POETICA</a></strong>
-      <br>Una máquina que convierte ruido en poesía. Three.js, GSAP y Blender.
+      <br>A machine that turns noise into poetry. Three.js, GSAP and Blender.
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/Pizarradas/syx--typography"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pizarradas/syx--typography/HEAD/docs/especimen-dark.png"><img src="https://raw.githubusercontent.com/Pizarradas/syx--typography/HEAD/docs/especimen.png" alt="Muestra de trazos, anillos y remates tipográficos"></picture></a>
+      <a href="https://github.com/Pizarradas/syx--typography"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pizarradas/syx--typography/HEAD/docs/especimen-dark.png"><img src="https://raw.githubusercontent.com/Pizarradas/syx--typography/HEAD/docs/especimen.png" alt="Sample of type strokes, bowls and serifs"></picture></a>
       <br><strong><a href="https://github.com/Pizarradas/syx--typography">syx--typography</a></strong>
-      <br>Una skill para crear tipografías con agentes de IA, del encargo al WOFF2.
+      <br>A skill for creating typefaces with AI agents, from brief to WOFF2.
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/Pizarradas/character-build-stylized"><img src="https://raw.githubusercontent.com/Pizarradas/character-build-stylized/HEAD/docs/img/reparto.jpg" alt="Los doce personajes 3D del reparto"></a>
-      <br><strong><a href="https://github.com/Pizarradas/character-build-stylized">Personajes estilizados</a></strong>
-      <br>Un sistema para crear, animar y revisar personajes 3D en Blender.
+      <a href="https://github.com/Pizarradas/character-build-stylized"><img src="https://raw.githubusercontent.com/Pizarradas/character-build-stylized/HEAD/docs/img/reparto.jpg" alt="The twelve 3D characters in the cast"></a>
+      <br><strong><a href="https://github.com/Pizarradas/character-build-stylized">Stylized characters</a></strong>
+      <br>A system for creating, animating and reviewing 3D characters in Blender.
     </td>
   </tr>
 </table>
 
-## Contacto
+## Contact
 
 [joseluispizarro.com](https://www.joseluispizarro.com) · [LinkedIn](https://www.linkedin.com/in/joseluispizarrodesign/) · [X](https://x.com/pizarradas)

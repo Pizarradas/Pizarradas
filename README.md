@@ -1,10 +1,14 @@
 # José Luis Pizarro
 
-**Senior Product Designer & Design Engineer.** I've spent 20+ years in digital product, working where design meets code: design systems, design tokens and the path from Figma to production front-end. Based in Madrid.
+**Senior Product Designer & Design Engineer.** I've spent nearly 20 years in digital product, working where design meets code: design systems, design tokens and the path from Figma to production front-end. Based in Madrid.
 
 ## SYX, my design system
 
+<a href="https://pizarradas.github.io/syx/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/syx-dark.jpg"><img src="img/syx-light.jpg" alt="SYX home page: Design with tokens, scale with @layer"></picture></a>
+
 [**SYX**](https://github.com/Pizarradas/syx) is a token-based SCSS design system with no external CSS dependencies. It's built for both people and AI agents: it includes a contract and a closed vocabulary so AI doesn't make up classes or tokens.
+
+**40 components · 7 themes, light and dark · 11 contract rules checked by machine · on npm**
 
 ```bash
 npm install syx-design-system
@@ -35,5 +39,7 @@ npm install syx-design-system
 </table>
 
 ## Contact
+
+Want to talk about design systems, product design or design engineering? Write to me at [profesional.pizarro@gmail.com](mailto:profesional.pizarro@gmail.com).
 
 [joseluispizarro.com](https://www.joseluispizarro.com) · [LinkedIn](https://www.linkedin.com/in/joseluispizarrodesign/) · [X](https://x.com/pizarradas)
